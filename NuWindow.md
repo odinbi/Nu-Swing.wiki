@@ -32,8 +32,8 @@ Modifier and Type | Field and Description
 `private int` | `y`<br/>the y-axis dimenstion of `NuWindow`.
 
 ## Constructor Summary
-Constructor and Description
----------------------------
+| Constructor and Description |
+-------------------------------
 `NuWindow(int x, int y)`<br/>Constructs a new window with the dimensions `x` and `y`.
 `NuWindow(String title, int x, int y)`<br/>Constructs a new window with title `title`, and dimensions `x` and `y`.
 `NuWindow(int x, int y, NuColor color)`<br/>Constructs a new window with dimensions `x` and `y`, and the background color `color`.
