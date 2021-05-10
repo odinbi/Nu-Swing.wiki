@@ -33,6 +33,8 @@ The standard approach of using the `NuSwing` package consist of the following st
 This example program follows this outline to displays a red circle on a gray background.
 
 ```java
+import NuSwing.*;
+
 public class NuSwingCircleExample {
     public static void main(String[] args){
         NuWindow nw = new NuWindow("Simple Cricle", 300, 300, NuColor.GRAY);
