@@ -25,6 +25,23 @@ Class | Description
 
 ## Pacage NuSwing Description
 
+The standard approach of using the `NuSwing` package consist of the following steps:
+1. Create a new `NuWindow`.
+2. Create a new `NuComponent`, by making a new object of any of the `NuComponent` or `NuShape` subclasses.
+3. Add the `NuComponent` to `NuWindow`.
+
+This example program follows this outline to displays a red circle on a gray background.
+
+```java
+public class NuSwingCircleExample {
+    public static void main(String[] args){
+        NuWindow nw = new NuWindow("Simple Cricle", 300, 300, NuColor.GRAY);
+        NuCircle nc = new NuCircle(50, new NuPoint(150, 150), NuColor.RED);
+        nw.addComponent(nc);
+    }
+}
+```
+
 The complete class diagram of `NuSwing`:
 
 ![class hierarchy](https://github.com/odinbi/Nu-Swing/blob/main/examples/images/NuSwing%20Overview.png)
