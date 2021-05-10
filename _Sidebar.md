@@ -1,6 +1,6 @@
 * [Home](https://github.com/odinbi/Nu-Swing/wiki)
 * [NuSwing (package)](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
-   <description>
+   <details>
    <summary>(contents)</summary>
 
    + [NuWindow](https://github.com/odinbi/Nu-Swing/wiki/NuWindow)
@@ -17,4 +17,4 @@
        * [NuPolygon](https://github.com/odinbi/Nu-Swing/wiki/NuPolygon)
        * [NuText](https://github.com/odinbi/Nu-Swing/wiki/NuText)
 
-   </description>
+   </details>
