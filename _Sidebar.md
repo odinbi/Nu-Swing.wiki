@@ -1,7 +1,7 @@
 * [Home](https://github.com/odinbi/Nu-Swing/wiki)
 * [NuSwing (package)](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
    <details>
-   <summary>(contents)</summary>
+   <summary>(package contents)</summary>
 
    + [NuWindow](https://github.com/odinbi/Nu-Swing/wiki/NuWindow)
    + [NuUtils](https://github.com/odinbi/Nu-Swing/wiki/NuUtils)
