@@ -27,4 +27,4 @@ Class | Description
 
 The complete class diagram of `NuSwing`:
 
-![class hierarchy](https://github.com/odinbi/Nu-Swing/blob/main/examples/images/NuSwing%20Overview(1).png)
+![class hierarchy](https://github.com/odinbi/Nu-Swing/blob/main/examples/images/NuSwing%20Overview.png)
