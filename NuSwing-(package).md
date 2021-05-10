@@ -22,3 +22,9 @@ Class | Description
 [`NuRectangle`](https://github.com/odinbi/Nu-Swing/wiki/NuRectangle) | A class with the graphical representation of a rectangle.
 [`NuPolygon`](https://github.com/odinbi/Nu-Swing/wiki/NuPolygon) | A class with the graphical representation of an arbitrary polygon.
 [`NuText`](https://github.com/odinbi/Nu-Swing/wiki/NuText) | A class with the graphical representation of a string.
+
+## Pacage NuSwing Description
+
+The complete class diagram of `NuSwing`:
+
+![class hierarchy](https://github.com/odinbi/Nu-Swing/blob/main/examples/images/NuSwing%20Overview(1).png)
