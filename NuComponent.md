@@ -47,4 +47,4 @@ Removes this component from `window`. Removed components will not be displayed i
 
 **Returns:**
 
-&nbsp;&nbsp;&nbsp;`boolean `- true if component was successfuly removed; otherwise false
+&nbsp;&nbsp;&nbsp;`boolean` - true if component was successfuly removed; otherwise false
