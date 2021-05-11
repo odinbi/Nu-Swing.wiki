@@ -7,8 +7,7 @@
 
 ***
 
-`public class NuColor`
-`extends Color`
+`public class NuColor`<br/>`extends Color`
 
 The `NuColor` class is used to encapsulate colors in the default sRGB space.
 
