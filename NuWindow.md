@@ -14,23 +14,6 @@ The `elements` are automatically displayed by [`WindowRunner`](#nested-class-sum
 
 ***
 
-## Nested Class Summary
-Modifier and Type | Class and Description
-------------------|----------------------
-private class | `NuWindow.WidownRunner`<br/>This class implements [`Runnable`](https://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html) support for the `NuWindow` class.
-private class | `NuWindow.NuPanel`<br/>This class extends [`JPanel`](https://docs.oracle.com/javase/7/docs/api/javax/swing/JPanel.html) and overwrites the `paintComponent` method to provide functionality for drawing.
-
-## Field Summary
-Modifier and Type | Field and Description
-------------------|----------------------
-`private ArayList<NuComponent>` | `elements`<br/>the element list containing all children of `NuWindow`.
-`private JFrame` | `frame`<br/>provides a frame for `NuWindow`.
-`private` [`NuColor`]() | `color`<br/>the background color of `NuWindow`.
-`private int` | `refreshRate`<br/>defines the refresh rate of `WindowRunner`.
-`private Thread` | `t`<br/>the internal drawing `Thread` of `NuWindow`.
-`private int` | `x`<br/>the x-axis dimension of `NuWindow`.
-`private int` | `y`<br/>the y-axis dimenstion of `NuWindow`.
-
 ## Constructor Summary
 |Constructor and Description |
 |----------------------------|
@@ -40,4 +23,64 @@ Modifier and Type | Field and Description
 `NuWindow(String title, int x, int y, NuColor color)`<br/>Constructs a new window with title `title`, dimensions `x` and `y`, and background color `color`.
 
 ## Method Summary
- 
+Modifier and Type | Method and Description
+------------------|-----------------------
+`public void` | [`setColor(NuColor color)`](#setColor)<br/>sets background color of `NuWindow`.
+`public void` | [`addComponent(NuComponent comp)`](#addcomponent)<br/>adds `comp` to the list of elemets.
+`public boolean` | [`remove(NuComponent comp)`](#remove)<br/>removes `comp` from the list of elements.
+`public ArrayList<NuComponent>` | [`getList()`](#getlist)<br/>retrieves a copy of the list of elements.
+`public void` | [`setList(ArrayList<NuComponent> list)`](#setlist)<br/>sets the list of elements to a copy of `list`.
+
+## Method Detail
+### setColor
+`public void` `setColor(`[`NuColor`](https://github.com/odinbi/Nu-Swing/wiki/NuColor)`color)`
+
+Sets the background color of `NuWindow` to `color`. Fills the entire area of `NuWindow`.
+
+*Parameters:*
+
+&nbsp;&nbsp;&nbsp;`color` - the specified `NuColor`
+
+---
+
+### addComponent
+`public void` `addComponent(`[`NuComponent`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent)`comp)`
+
+Adds `comp` to the list of elements. The elements of the list are displayed in `NuWindow`.
+
+*Parameters:*
+
+&nbsp;&nbsp;&nbsp;`comp` - the specified `NuComponent`
+
+---
+
+### remove
+`public void` `remove(`[`NuComponent`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent)`comp)`
+
+Removes `comp` from the list of elements.
+
+*Parameters:*
+
+&nbsp;&nbsp;&nbsp;`comp` - the specified `NuComponent`
+
+---
+
+### getList
+`public`[`ArrayList`](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html)[`<NuComponent>`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent) `getList()`
+
+Makes a shallow copy of the list of elements and returns the copy.
+
+*Returns:*
+
+&nbsp;&nbsp;&nbsp;a copy of the list of elemets
+
+---
+
+### setList
+`public void` `setList(ArrayList<NuComponent> list)`
+
+Sets the list of elements to a shallow copy of `list`.
+
+*Parameters:*
+
+&nbsp;&nbsp;&nbsp;`list` - the specified `ArrayList`
