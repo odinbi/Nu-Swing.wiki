@@ -40,7 +40,7 @@ Sets `this.action` to `action` of this `NuButton`.
 
 **Parameters:**
 
-&nbsp;&nbsp;&nbsp;If `action` is null the button will become inactive. If `action` is an empty method `() -> ();` then the button will perform no action when pushed.<br/>&nbsp;&nbsp;&nbsp;Otherwise, this `NuButton` will perform the method provided by `action`.
+&nbsp;&nbsp;&nbsp;If `action` is null the button will become inactive.<br/>&nbsp;&nbsp;&nbsp;If `action` is an empty method `() -> ();` then the button will perform no action when pushed.<br/>&nbsp;&nbsp;&nbsp;Otherwise, this `NuButton` will perform the method provided by `action`.
 
 ### setVisible
 `public void setVisible(boolean visible)`
