@@ -46,4 +46,4 @@ public class NuSwingCircleExample {
 
 The complete class diagram of `NuSwing`:
 
-![class hierarchy](https://github.com/odinbi/Nu-Swing/blob/main/examples/images/NuSwing%20Overview.png)
+![class hierarchy](https://github.com/odinbi/Nu-Swing/blob/main/examples/images/NuSwing%20Overview%20transparent.png)
