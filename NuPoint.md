@@ -17,8 +17,8 @@ The `NuPoint` class represents a geometric point located in the carthesian coord
 ## Field Summary
 Modifier and Type | Field and Description
 ------------------|----------------------
-float | `x`<br/>The X-axis coordinate.
-float | `y`<br/>The Y-axis coordinate.
+float | `x`<br/>The X-axis position.
+float | `y`<br/>The Y-axis position.
 
 ## Constructor Summary
 | Constructor and Description |
