@@ -5,6 +5,7 @@
 `NuSwing.NuComponent`
 
 **Direct Known Subclasses:**
+
 [`NuShape`](https://github.com/odinbi/Nu-Swing/wiki/NuShape), [`NuButton`](https://github.com/odinbi/Nu-Swing/wiki/NuButton), [`NuTextfield`](https://github.com/odinbi/Nu-Swing/wiki/NuTextfield)
 
 ***
