@@ -6,6 +6,8 @@
 &nbsp;&nbsp;&nbsp;`NuSwing.NuButton`
 
 ***
+`public class NuButton`<br/>`extends NuComponent`
+
 
 An implementation of a "push" button.
 
