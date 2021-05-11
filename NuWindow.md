@@ -10,7 +10,7 @@
 
 A `NuWindow` is a container that can display it's contents in a [`JFrame`](https://docs.oracle.com/javase/7/docs/api/javax/swing/JFrame.html). `NuWidndow` has an [`ArrayList`](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html) [`elements`](#field-summary) of type [`NuComponent`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent).
 
-The `elements` are automatically displayed by [`WindowRunner`](#nested-class-summary) that calls repaint on [`NuPanel`](#nested-class-summary) which draws the `elements`.
+The `elements` are automatically displayed by the internal `WindowRunner`.
 
 ***
 
