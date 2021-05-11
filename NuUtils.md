@@ -25,7 +25,7 @@ Modifier and Type | Method and Description
 ### sleep
 `public static void sleep(int ms)`
 
-Causes the currently executing thread to sleep (temporarily cease execution) for the specified number of milliseconds.
+Causes the currently executing thread to sleep (temporarily cease execution) for the specified number of milliseconds. Handles Exception thrown by `Thread.sleep`.
 
 **Parameters:**
 
@@ -34,7 +34,7 @@ Causes the currently executing thread to sleep (temporarily cease execution) for
 ### sleep
 `public static void sleep()`
 
-Causes the currently executing thread to sleep (temporarily cease execution) for 40 milliseconds.
+Causes the currently executing thread to sleep (temporarily cease execution) for 40 milliseconds. Handles Exception thrown by `Thread.sleep`.
 
 40 milliseconds is the gap between each refresh cycle in [`NuWindow`](https://github.com/odinbi/Nu-Swing/wiki/NuWindow). `NuWindow` has a refreshrate of 25 Hz.
 
