@@ -37,7 +37,7 @@ Modifier and Type | Method and Description
 
 Sets the background color of `NuWindow` to `color`. Fills the entire area of `NuWindow`.
 
-*Parameters:*
+**Parameters:**
 
 &nbsp;&nbsp;&nbsp;`color` - the specified `NuColor`
 
@@ -48,7 +48,7 @@ Sets the background color of `NuWindow` to `color`. Fills the entire area of `Nu
 
 Adds `comp` to the list of elements. The elements of the list are displayed in `NuWindow`.
 
-*Parameters:*
+**Parameters:**
 
 &nbsp;&nbsp;&nbsp;`comp` - the specified `NuComponent`
 
@@ -59,7 +59,7 @@ Adds `comp` to the list of elements. The elements of the list are displayed in `
 
 Removes `comp` from the list of elements.
 
-*Parameters:*
+**Parameters:**
 
 &nbsp;&nbsp;&nbsp;`comp` - the specified `NuComponent`
 
@@ -70,7 +70,7 @@ Removes `comp` from the list of elements.
 
 Makes a shallow copy of the list of elements and returns the copy.
 
-*Returns:*
+**Returns:**
 
 &nbsp;&nbsp;&nbsp;a copy of the list of elemets
 
@@ -81,6 +81,6 @@ Makes a shallow copy of the list of elements and returns the copy.
 
 Sets the list of elements to a shallow copy of `list`.
 
-*Parameters:*
+**Parameters:**
 
 &nbsp;&nbsp;&nbsp;`list` - the specified `ArrayList`
