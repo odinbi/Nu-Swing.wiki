@@ -32,7 +32,6 @@ Modifier and Type | Field and Description
 Modifier and Type | Method and Description
 ------------------|-----------------------
 `void` | [`setAction(Runnable action)`](#setaction)<br/>Sets the action of this `NuButton`.
-`void` | [`setVisible(boolean visible)`](#setvisible)<br/>Sets visible of this `NuButton`.
 
 ## Method Detail
 ### setAction
@@ -43,12 +42,3 @@ Sets `this.action` to `action` of this `NuButton`.
 **Parameters:**
 
 &nbsp;&nbsp;&nbsp;If `action` is null the button will become inactive.<br/>&nbsp;&nbsp;&nbsp;If `action` is an empty method `() -> ();` then the button will perform no action when pushed.<br/>&nbsp;&nbsp;&nbsp;Otherwise, this `NuButton` will perform the method provided by `action` when pushed.
-
-### setVisible
-`public void setVisible(boolean visible)`
-
-Shows or hides this `NuButton` depending on the value of parameter visible.
-
-**Parameters:**
-
-&nbsp;&nbsp;&nbsp;visible - if true, shows this component; if false, hides this component
