@@ -77,7 +77,7 @@ Makes a shallow copy of the list of elements and returns the copy.
 ---
 
 ### setList
-`public void` `setList(ArrayList<NuComponent> list)`
+`public void` `setList(`[`ArrayList`](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html)[`<NuComponent>`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent)`list)`
 
 Sets the list of elements to a shallow copy of `list`.
 
