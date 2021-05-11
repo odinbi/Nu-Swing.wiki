@@ -28,7 +28,7 @@ Modifier and Type | Field and Description
 | Constructor and Description |
 |-----------------------------|
 | `NuColor(int red, int green, int blue)`<br/>Creates an opaque sRGB color with the specified red, green and blue values in the range (0-255). |
-| `NuColor(int hexRGB)`<br/>Creates an opaque sRGB color with the specified combined RGB value consisting of the red component in bits 16-23, the green component in bits 8-15, and the blue component in bits 0-7. Range (#000000 - #FFFFFF), decimal (0 - 16.777.215) |
+| `NuColor(int hexRGB)`<br/>Creates an opaque sRGB color with the specified combined RGB value consisting of the red component in bits 16-23, the green component in bits 8-15, and the blue component in bits 0-7. Range (#000000 - #FFFFFF), decimal (0 - 16777215) |
 
 ## Field Detail
 ### BLACK
