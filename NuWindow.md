@@ -14,6 +14,12 @@ The `elements` are automatically displayed by [`WindowRunner`](#nested-class-sum
 
 ***
 
+## Field Summary
+Modifier and Type | Field and Description
+------------------|----------------------
+`private` [`ArrayList`](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html)[`<NuComponent>`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent) | `elements`<br/>The list of all components displayed by `NuWindow`.
+`private` [`NuColor`](https://github.com/odinbi/Nu-Swing/wiki/NuColor) | `color`<br/>Background color of `NuWindow`, fills the entire area of the `NuWindow`.
+
 ## Constructor Summary
 |Constructor and Description |
 |----------------------------|
@@ -35,7 +41,7 @@ Modifier and Type | Method and Description
 ### setColor
 `public void` `setColor(`[`NuColor`](https://github.com/odinbi/Nu-Swing/wiki/NuColor)`color)`
 
-Sets the background color of `NuWindow` to `color`. Fills the entire area of `NuWindow`.
+Sets `color` of this `NuWindow` to `color`. Fills the entire area of this `NuWindow`.
 
 **Parameters:**
 
