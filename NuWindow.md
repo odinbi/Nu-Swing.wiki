@@ -46,7 +46,7 @@ Sets the background color of `NuWindow` to `color`. Fills the entire area of `Nu
 ### addComponent
 `public void` `addComponent(`[`NuComponent`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent)`comp)`
 
-Adds `comp` to the list of elements. The elements of the list are displayed in `NuWindow`.
+Adds `comp` to the list of elements. The elements of the list are displayed by `NuWindow`.
 
 **Parameters:**
 
