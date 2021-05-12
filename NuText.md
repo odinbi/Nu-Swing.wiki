@@ -32,7 +32,7 @@ private int | `fontSize`<br/>The font size of `text`.
 Modifier and Type | Field and Description
 ------------------|----------------------
 void | [`setFontSize(int pts)`](#setfontsize)<br/>Sets the font size to `pts`.
-void | [`setText`](#settext)<br/>Sets the text to `text`.
+void | [`setText(String text)`](#settext)<br/>Sets the text to `text`.
 
 
 ## Method Detail
