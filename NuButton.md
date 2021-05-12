@@ -31,7 +31,8 @@ Modifier and Type | Field and Description
 ## Method Summary
 Modifier and Type | Method and Description
 ------------------|-----------------------
-`void` | [`setAction(Runnable action)`](#setaction)<br/>Sets the action of this `NuButton`.
+void | [`setAction(Runnable action)`](#setaction)<br/>Sets the action of this `NuButton`.
+void | [`setName(String name)`](#setName)<br/>Sets the name to `name`.
 
 ## Method Detail
 ### setAction
@@ -42,3 +43,12 @@ Sets `this.action` to `action` of this `NuButton`.
 **Parameters:**
 
 &nbsp;&nbsp;&nbsp;If `action` is null the button will become inactive.<br/>&nbsp;&nbsp;&nbsp;If `action` is an empty method `() -> ();` then the button will perform no action when pushed.<br/>&nbsp;&nbsp;&nbsp;Otherwise, this `NuButton` will perform the method provided by `action` when pushed.
+
+### setName
+`public void setName(String name)`
+
+Sets this button name to `name`. Changes the display text to `name`.
+
+**Parameters:**
+
+&nbsp;&nbsp;&nbsp;`name` - the specified name
