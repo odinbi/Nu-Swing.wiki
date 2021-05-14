@@ -2,7 +2,7 @@
 
 # Class NuWindow
 
-`NuSwing.NuWindow`
+`nuswing.NuWindow`
 
 ***
 
