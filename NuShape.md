@@ -1,9 +1,9 @@
-[`package NuSwing`](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
+[`package nuswing`](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
 
 ## Class NuShape
 
-[`NuSwing.NuComponent`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent)<br/>
-&nbsp;&nbsp;&nbsp;`NuSwing.NuShape`
+[`nuswing.NuComponent`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent)<br/>
+&nbsp;&nbsp;&nbsp;`nuswing.NuShape`
 
 **Direct Known Subclasses:**<br/>
 [`NuPoint`](https://github.com/odinbi/Nu-Swing/wiki/NuPoint),[`NuLine`](https://github.com/odinbi/Nu-Swing/wiki/NuLine),[`NuCircle`](https://github.com/odinbi/Nu-Swing/wiki/NuCircle),[`NuRectangle`](https://github.com/odinbi/Nu-Swing/wiki/NuRectangle),[`NuPolygon`](https://github.com/odinbi/Nu-Swing/wiki/NuPolygon),[`NuText`](https://github.com/odinbi/Nu-Swing/wiki/NuText)
