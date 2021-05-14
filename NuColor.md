@@ -1,9 +1,9 @@
-[`package NuSwing`](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
+[`package nuswing`](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
 
 # Class NuColor
-[`java.lang.Object`](https://docs.oracle.com/javase/7/docs/api/java/lang/Object.html)
-&nbsp;&nbsp;&nbsp;[`java.awt.Color`](https://docs.oracle.com/javase/7/docs/api/java/awt/Color.html)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`NuSwing.NuColor`](https://docs.oracle.com/javase/8/docs/api/java/awt/Color.html)
+[`java.lang.Object`](https://docs.oracle.com/javase/7/docs/api/java/lang/Object.html)<br/>
+&nbsp;&nbsp;&nbsp;[`java.awt.Color`](https://docs.oracle.com/javase/7/docs/api/java/awt/Color.html)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`nuswing.NuColor`](https://docs.oracle.com/javase/8/docs/api/java/awt/Color.html)
 
 ***
 
