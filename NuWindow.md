@@ -1,4 +1,4 @@
-[`package NuSwing`](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
+[`package nuswing`](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
 
 # Class NuWindow
 
