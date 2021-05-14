@@ -1,9 +1,9 @@
-[`package NuSwing`](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
+[`package nuswing`](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
 
 # Class NuButton
 
-[`NuSwing.NuComponent`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent)<br/>
-&nbsp;&nbsp;&nbsp;`NuSwing.NuButton`
+[`nuswing.NuComponent`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent)<br/>
+&nbsp;&nbsp;&nbsp;`nuswing.NuButton`
 
 ***
 `public class NuButton`<br/>`extends NuComponent`
