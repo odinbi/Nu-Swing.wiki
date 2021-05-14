@@ -1,4 +1,4 @@
-This is the `NuSwing package` page
+This is the `nuswing package` page
 
 ***
 
