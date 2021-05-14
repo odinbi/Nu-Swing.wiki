@@ -1,10 +1,10 @@
-[`package NuSwing`](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
+[`package nuswing`](https://github.com/odinbi/Nu-Swing/wiki/NuSwing-(package))
 
 # Class NuLine
 
-[`NuSwing.NuComponent`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent)<br/>
-&nbsp;&nbsp;&nbsp;[`NuSwing.NuShape`](https://github.com/odinbi/Nu-Swing/wiki/NuShape)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`NuSwing.NuLine`
+[`nuswing.NuComponent`](https://github.com/odinbi/Nu-Swing/wiki/NuComponent)<br/>
+&nbsp;&nbsp;&nbsp;[`nuswing.NuShape`](https://github.com/odinbi/Nu-Swing/wiki/NuShape)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`nuswing.NuLine`
 
 ***
 
